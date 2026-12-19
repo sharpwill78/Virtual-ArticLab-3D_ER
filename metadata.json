@@ -1,0 +1,6 @@
+{
+  "name": "ArticLab 3D",
+  "description": "구강내 치아 STL 모델 자동 교합기 마운팅 시뮬레이션 및 3D 교합 간섭 정밀 분석 워크스테이션",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
